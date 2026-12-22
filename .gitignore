@@ -5,3 +5,6 @@
 acme/**/data/faces94.zip
 acme/**/data/HeartMatrixA.npz
 acme/**/data/HeartMatrixD.npy
+acme/**/data/FARS.npy
+acme/**/data/english.txt
+acme/**/data/earthquakes.npy
